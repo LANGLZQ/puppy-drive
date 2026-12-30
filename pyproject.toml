@@ -1,0 +1,6 @@
+[project]
+name = "puppy-drive"
+version = "1.0.0"
+description = "本地网盘：文件管理/分享记录/回收站/配额/版本/可选局域网HTTP（无广告）"
+requires-python = ">=3.9"
+dependencies = []
